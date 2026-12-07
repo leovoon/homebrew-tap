@@ -1,16 +1,15 @@
 class VimiumNativeZ < Formula
   desc "Keyboard-driven UI control for macOS (Zig port of VimiumNative)"
   homepage "https://github.com/leovoon/vimium-native-z"
-  url "https://github.com/leovoon/vimium-native-z/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "f794acef59b6b6e924d58a5eedae8498d727e845b20d31af95047df6329f6178"
+  url "https://github.com/leovoon/vimium-native-z/releases/download/v0.1.1/vimium-native-z-arm64.tar.gz"
+  sha256 "638289fae8761ad4aed26de14659801f19be289d58bb0a3705c987ca092bdd55"
   license "MIT"
 
   depends_on :macos
-  depends_on "zig" => :build
+  depends_on arch: :arm64
 
   def install
-    system "zig", "build", "-Doptimize=ReleaseFast"
-    bin.install "zig-out/bin/vimium-native" => "vimium-native-z"
+    bin.install "vimium-native-z"
   end
 
   test do
