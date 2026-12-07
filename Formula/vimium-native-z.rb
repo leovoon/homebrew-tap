@@ -1,8 +1,8 @@
 class VimiumNativeZ < Formula
   desc "Keyboard-driven UI control for macOS (Zig port of VimiumNative)"
   homepage "https://github.com/leovoon/vimium-native-z"
-  url "https://github.com/leovoon/vimium-native-z/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3fd83dc0bb0613b70a906bf72e1c407c2eb9d5c4c187dd76f345e41bf698817e"
+  url "https://github.com/leovoon/vimium-native-z/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "f794acef59b6b6e924d58a5eedae8498d727e845b20d31af95047df6329f6178"
   license "MIT"
 
   depends_on :macos
